@@ -1,0 +1,26 @@
+node_modules/
+dist/
+.wrangler/
+.dev.vars*
+.env
+.env.*
+!.env.example
+
+# Local account settings, credentials and database exports
+.aws/
+.codex/
+.agents/
+*.local.jsonc
+.pgpass
+.pg_service.conf
+*.key
+*.pem
+*.p12
+*.pfx
+*.sqlite*
+*.dump
+*.backup
+backups/
+*.gpg
+*.log
+supabase/.temp/

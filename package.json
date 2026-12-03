@@ -1,0 +1,26 @@
+{
+  "name": "newspull",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npm run build && wrangler dev --local -c workers/wrangler.reader.jsonc",
+    "build": "vite build",
+    "test": "node --test --test-isolation=none test/*.test.ts test/*.test.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "lucide-react": "0.553.0",
+    "postgres": "4.2.0",
+    "react": "19.2.9",
+    "react-dom": "19.2.9"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.3.16",
+    "@types/node": "24.19.2",
+    "saxes": "6.0.0",
+    "typescript": "5.9.3",
+    "vite": "7.2.2",
+    "wrangler": "4.151.1"
+  }
+}
