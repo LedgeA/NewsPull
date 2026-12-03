@@ -1,6 +1,6 @@
 # NewsPull
 
-A private technology news and research reader for desktop and phone. NewsPull groups reports about the same development into one story, shows which sources support the brief, and flags new coverage when you return.
+A personal technology news and research reader for desktop and phone. NewsPull groups reports about the same development into one story, shows which sources support the brief, and flags new coverage when you return.
 
 ## Screenshot
 
